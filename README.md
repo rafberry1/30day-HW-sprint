@@ -1,2 +1,2 @@
 # 30day-HW-sprint
-hardware basics with focus on certain hardware engineering niche eventually  
+this is my first repo showcasing my journey from day 0 of hardware engineering knowledge (other than school courses). i am following @contentwidthcaleb 's  on IG "30-Day Sprint" challenge that he posted on Notion. it touches core concepts like verilog, sequential circuits, combinational circuits, etc. and choosing a hardware engineering niche such as asic design, verification, etc. 
