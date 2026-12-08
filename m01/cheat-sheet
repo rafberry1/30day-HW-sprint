@@ -1,0 +1,16 @@
+// module and ports, wire vs reg, assign vs always, and how to write a bus like [7:0]
+
+/** 
+module: 
+  rough equivalents of functions with return values in other languages - refers to inputs, outputs, etc
+ports; 
+  inputs, outputs, bi-directional (inout)
+wire vs reg: 
+  wires connects two points while reg stores values
+assign vs always :
+  assign is used only for combinational logic and is executed continuously
+  always executes always, only drives reg and integer data types; not wire data
+bus :
+  can either be written [7:0] or [0:7]
+  the only change is the way each vector is read, so either 7 downto 0 or 0 to 7 
+**/
