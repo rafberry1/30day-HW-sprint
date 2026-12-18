@@ -1,0 +1,2 @@
+a latch gets inferred when the synthesis tool adds a memory element to hold a previous value because our combinational logic didn't account for a certain condition;
+ex. if with no else, case with no default
